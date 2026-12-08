@@ -1,0 +1,16 @@
+# Python virtual environment and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Local data (chat history, databases)
+*.db
+*.sqlite
+*.sqlite3
+
+# Secrets
+.env
+
+# OS files
+.DS_Store

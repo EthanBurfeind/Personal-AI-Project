@@ -1,0 +1,6 @@
+faster-whisper
+numpy
+pyttsx3
+pyyaml
+requests
+sounddevice
